@@ -1,162 +1,68 @@
- <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050816,45:111B3D,100:7028FF&text=BILAL%20ESSANHAJI&fontSize=48&fontColor=00E5FF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=15&descAlignY=58&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+digital+universe.;I+turn+ideas+into+code.;Learning+today.+Building+tomorrow.;Always+exploring+what's+possible." />
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/bilalsenhaji88-jpg)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=8B5CF6)](https://github.com/bilalsenhaji88-jpg?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=bilalsenhaji88-jpg&style=for-the-badge&color=7028FF)](https://github.com/bilalsenhaji88-jpg)
-
-</div>
-
----
-
-<h2 align="center">◈ WHO AM I?</h2>
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### `>_ The Developer`
-
-I'm **Bilal Essanhaji**, an aspiring software developer from Morocco 🇲🇦.
-
-Currently studying at **YouCode**, where I'm developing my programming skills through hands-on projects, collaboration and continuous learning.
-
-I'm passionate about understanding how technology works and transforming ideas into practical solutions.
-
-**My mindset:**
-
-- Build with purpose.
-- Learn through experimentation.
-- Solve problems creatively.
-- Never stop improving.
-
-</td>
-<td width="40%" align="center" valign="middle">
-
-<img src="https://skillicons.dev/icons?i=github,js,html,css&theme=dark" width="200"/>
-
-<br/>
-
-**LEARN // BUILD // EVOLVE**
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">◈ TECH ARSENAL</h2>
-
 <div align="center">
 
-### Languages & Web Development
+  <img src="profile/cards/01-header.svg" width="100%" alt="Header" />
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+  <br/>
 
-### Tools & Technologies
+  <img src="https://komarev.com/ghpvc/?username=sample-dev&style=flat-square&color=FF8A3D&label=PROFILE+VIEWS" alt="Profile Views" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+  <br/><br/>
 
-</div>
+  <img src="profile/cards/02-about-chat.svg" width="100%" alt="About Me" />
 
----
+  <br/><br/>
 
-<h2 align="center">◈ CURRENT OPERATIONS</h2>
+  <img src="profile/cards/03-tech-stack.svg" width="100%" alt="Tech Stack" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+  <br/><br/>
 
-### ⚡ Current Focus
+  <img src="profile/cards/04a-github-stats.svg" width="49%" alt="GitHub Stats" />
+  <img src="profile/cards/04b-languages.svg" width="49%" alt="Most Used Languages" />
 
-- Mastering JavaScript.
-- Strengthening programming fundamentals.
-- Developing responsive interfaces.
-- Improving problem-solving.
-- Building real-world projects.
+  <br/><br/>
 
-</td>
-<td width="50%" valign="top">
+  <img src="profile/cards/05-streak.svg" width="100%" alt="Contribution Streaks" />
 
-### 🎯 Mission Objectives
+  <br/><br/>
 
-- Become a professional software developer.
-- Build a strong technical portfolio.
-- Explore Artificial Intelligence.
-- Contribute to meaningful projects.
-- Keep pushing beyond my limits.
+  <img src="profile/cards/06-tetris.svg" width="100%" alt="Contribution Tetris" />
 
-</td>
-</tr>
-</table>
+  <br/><br/>
 
----
+  <img src="profile/cards/07-activity-ribbon.svg" width="100%" alt="Contribution Activity" />
 
-<h2 align="center">◈ PROJECT DATABASE</h2>
+  <br/><br/>
 
-<div align="center">
+  <img src="profile/cards/08-trophies.svg" width="100%" alt="Trophy Cabinet" />
 
-<a href="https://github.com/bilalsenhaji88-jpg?tab=repositories">
-<img src="https://img.shields.io/badge/ACCESS_ALL_PROJECTS-00E5FF?style=for-the-badge&logo=github&logoColor=000000"/>
-</a>
+  <br/><br/>
 
-</div>
+  <img src="profile/cards/09-achievements.svg" width="100%" alt="GitHub Achievements" />
 
-**Selected work:**
+  <br/><br/>
 
-| Project | Description | Technologies |
-|---|---|---|
-| Élan Fitness | Responsive multi-page gym website | HTML · CSS |
-| Election Management | Console-based election management application | JavaScript |
-| More projects | Exploring, experimenting and building | In progress |
+  <img src="profile/cards/10-competitive.svg" width="100%" alt="Competitive Programming" />
 
----
+  <br/><br/>
 
-<h2 align="center">◈ GITHUB STATISTICS</h2>
+  <a href="https://github.com/sample-dev/pulse-query"><img src="profile/cards/11-project-1.svg" width="49%" alt="pulse-query" /></a>
+  <a href="https://github.com/sample-dev/sketch-flow"><img src="profile/cards/11-project-2.svg" width="49%" alt="sketch-flow" /></a>
+  <br/>
+  <a href="https://github.com/sample-dev/kube-lens"><img src="profile/cards/11-project-3.svg" width="49%" alt="kube-lens" /></a>
+  <a href="https://github.com/sample-dev/neural-cache"><img src="profile/cards/11-project-4.svg" width="49%" alt="neural-cache" /></a>
 
-<div align="center">
+  <br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bilalsenhaji88-jpg&show_icons=true&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=8B5CF6&text_color=E6EDF3&rank_icon=github"/>
+  <a href="https://github.com/sample-dev"><img src="profile/cards/12-btn-1.svg" width="13.4%" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/sample-dev"><img src="profile/cards/12-btn-2.svg" width="13.4%" alt="LinkedIn" /></a>
+  <a href="mailto:hello@example.com"><img src="profile/cards/12-btn-3.svg" width="13.4%" alt="Email" /></a>
+  <a href="https://leetcode.com/"><img src="profile/cards/12-btn-4.svg" width="13.4%" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/"><img src="profile/cards/12-btn-5.svg" width="13.4%" alt="CodeChef" /></a>
+  <a href="https://www.geeksforgeeks.org/"><img src="profile/cards/12-btn-6.svg" width="13.4%" alt="GeeksforGeeks" /></a>
+  <a href="https://www.hackerrank.com/"><img src="profile/cards/12-btn-7.svg" width="13.4%" alt="HackerRank" /></a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilalsenhaji88-jpg&layout=compact&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=E6EDF3"/>
+  <br/><br/>
 
-<br/><br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=bilalsenhaji88-jpg&hide_border=true&background=050816&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=00E5FF&dates=8B949E"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=bilalsenhaji88-jpg&bg_color=050816&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
-
-<h2 align="center">◈ BEYOND THE CODE</h2>
-
-<div align="center">
-
-<img width="80%" src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=CODE%20TODAY...&fontSize=35&fontColor=00E5FF&fontAlignY=40"/>
-
-<img width="80%" src="https://capsule-render.vercel.app/api?type=transparent&height=75&text=LEAD%20TOMORROW.&fontSize=32&fontColor=8B5CF6&fontAlignY=50"/>
-
-<br/>
-
-**The future belongs to those who build it.**
-
-<br/>
-
-<a href="https://github.com/bilalsenhaji88-jpg">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF"/>
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7028FF,50:111B3D,100:050816"/>
+  <img src="profile/cards/12-footer.svg" width="100%" alt="Footer" />
 
 </div>

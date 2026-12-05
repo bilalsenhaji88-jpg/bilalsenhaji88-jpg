@@ -44,16 +44,16 @@ GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 # Replace these values with your own details or set GITHUB_USERNAME env var.
 # ---------------------------------------------------------------------------
 PROFILE: dict[str, Any] = {
-    "username": os.environ.get("GITHUB_USERNAME") or os.environ.get("GITHUB_REPOSITORY_OWNER") or "sample-dev",
-    "name": "Your Name",
+    "username": os.environ.get("bilal essanhaji") or os.environ.get("GITHUB_REPOSITORY_OWNER") or "sample-dev",
+    "name": "BILAL ESSANHAJI",
     "roles": [
         "Full-Stack Engineer",
         "Distributed Systems",
         "Open Source Builder",
         "UI/UX & Graphics",
     ],
-    "location": "Your City, Country",
-    "college": "Your University (2022–2026)",
+    "location": "SAFI",
+    "college": " YOUCODE(2026-2028)",
     "learning": "Rust, WebGPU & Distributed Consensus",
     "status": "shipping",
     "about_chat": [
@@ -125,13 +125,10 @@ PROFILE: dict[str, Any] = {
         },
     ],
     "links": [
-        {"key": "github", "label": "GitHub", "url": "https://github.com/sample-dev", "accent": "#FF8A3D"},
-        {"key": "linkedin", "label": "LinkedIn", "url": "https://linkedin.com/in/sample-dev", "accent": "#FFD45C"},
-        {"key": "gmail", "label": "Email", "url": "mailto:hello@example.com", "accent": "#FF9EB1"},
-        {"key": "leetcode", "label": "LeetCode", "url": "https://leetcode.com/", "accent": "#FF8A3D"},
-        {"key": "codechef", "label": "CodeChef", "url": "https://www.codechef.com/", "accent": "#8FD694"},
-        {"key": "geeksforgeeks", "label": "GFG", "url": "https://www.geeksforgeeks.org/", "accent": "#8FD694"},
-        {"key": "hackerrank", "label": "HackerRank", "url": "https://www.hackerrank.com/", "accent": "#FFD45C"},
+        {"key": "github", "label": "GitHub", "url": "https://github.com/bilalsenhaji88-jpg", "accent": "#FF8A3D"},
+        {"key": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/bilal-essanhaji-368654328/", "accent": "#FFD45C"},
+        {"key": "gmail", "label": "Email", "url": "essanhajibilal2@gmail.com", "accent": "#FF9EB1"},
+        {"key": "hackerrank", "label": "HackerRank", "url": "https://www.hackerrank.com/profile/bilalsenhaji88", "accent": "#FFD45C"},
     ],
 }
 

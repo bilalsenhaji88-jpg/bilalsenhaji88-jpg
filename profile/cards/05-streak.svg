@@ -38,7 +38,7 @@
   <!-- Total Contributions -->
   <text x="213" y="64" text-anchor="middle" font-family="'Fragment Mono', monospace" font-size="12.5" fill="#A29C94" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
   <text x="213" y="132" text-anchor="middle" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="54" fill="#8FD694">289</text>
-  <text x="213" y="176" text-anchor="middle" font-family="'Fragment Mono', monospace" font-size="12" fill="#A29C94">2025-12-07 → 2026-12-06</text>
+  <text x="213" y="176" text-anchor="middle" font-family="'Fragment Mono', monospace" font-size="12" fill="#A29C94">2025-12-07 → 2026-12-07</text>
 
   <!-- Current Streak -->
   <circle cx="640" cy="112" r="54" fill="none" stroke="#17191D" stroke-width="8"/>
